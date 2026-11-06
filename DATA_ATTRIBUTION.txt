@@ -1,0 +1,5 @@
+Dataset attribution: Wolberg, W., Mangasarian, O., Street, N., & Street, W. (1993). Breast Cancer Wisconsin (Diagnostic) [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5DW2B
+
+The UCI dataset page states that the data are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Dataset source: https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic
+
+The included CSV is exported from the copy bundled with scikit-learn. Preserve attribution to UCI and the listed dataset authors when redistributing or adapting the data. This project is educational only and is not intended for clinical use.

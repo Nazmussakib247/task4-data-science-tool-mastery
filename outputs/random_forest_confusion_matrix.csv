@@ -1,0 +1,3 @@
+,pred_malignant,pred_benign
+actual_malignant,39,3
+actual_benign,0,72
